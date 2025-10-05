@@ -1,0 +1,15 @@
+@import "tailwindcss";
+.nav-li{
+  @apply sm:w-auto text-[12px] transition-all hover:scale-110 sm:text-[14px] md:text-[16px] lg:text-[20px] hover:cursor-pointer rounded-full w-fit hover:bg-[#ffffff7f]  sm:py-1 sm:px-3 flex justify-center items-center
+}
+.skill_cell{
+  @apply bg-black text-2xl text-amber-50 px-4 py-2 rounded-full text-center hover:bg-[#000000d9] hover:scale-110 hover:shadow-[0_0_20px_5px] hover:shadow-amber-800 transition duration-300
+}
+.project_cell{
+  @apply hover:scale-[1.009] max-w-[1300px] transition duration-200 flex flex-col bg-blue-100 rounded-[65px] mt-6 sm:rounded-[90px] w-[90%] pl-12 pr-9 sm:pl-19 sm:pr-15 py-11
+}
+body{
+  background-color:#1d1d1d;
+  user-select: none;
+  scroll-behavior: smooth;
+}
